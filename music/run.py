@@ -40,7 +40,7 @@ os.makedirs('out', exist_ok=True)
 dit = AceStepHandler()
 print(dit.initialize_service(project_root=os.path.abspath('ace15'), config_path='acestep-v15-turbo', device='cpu'), flush=True)
 for s, ver in mine:
-    name = f"{s['id']:02d} {s['title']} ({s['vibe']} vibe) - {ver}"
+    name = f"{s['id']:02d} {s['title']} ({s['vibe']} vibe) - {ver}{s.get('tag', '')}"
     t = time.time()
     inst = ver == 'Instrumental'
     cap = s['caption'] + (', instrumental, no vocals' if inst else ', ' + s['voice'])

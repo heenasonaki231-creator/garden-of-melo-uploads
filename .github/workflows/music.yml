@@ -2,7 +2,7 @@ name: make-music
 on:
   push:
     branches: [main]
-    paths: ['music/specs.json', 'music/run.py', '.github/workflows/music.yml']
+    paths: ['music/specs.json']
 permissions:
   contents: write
 jobs:
