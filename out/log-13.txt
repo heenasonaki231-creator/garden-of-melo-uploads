@@ -1,0 +1,14 @@
+my jobs [(14, 'Vocal'), (28, 'Vocal')]
+
+============================================================
+Main model not found. Starting automatic download...
+============================================================
+
+Downloading main model from ACE-Step/Ace-Step1.5...
+Destination: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints
+This may take a while depending on your internet connection...
+('[OK] Model initialized successfully on cpu\nMain model: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/acestep-v15-turbo\nVAE: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/vae\nText encoder: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float32\nAttention: sdpa\nCompiled: False\nQuantization: Disabled\nOffload to CPU: False\nOffload DiT to CPU: False\nMLX DiT: Unavailable (PyTorch fallback)\nMLX VAE: Unavailable (PyTorch fallback)', True)
+DONE 14 Empty Rooms (Love Is Gone vibe) - Vocal 563 s
+DONE instrumental 14 Empty Rooms (Love Is Gone vibe) - Vocal 654 s
+DONE 28 Way Back Home (Into Your Arms vibe) - Vocal 510 s
+DONE instrumental 28 Way Back Home (Into Your Arms vibe) - Vocal 598 s
