@@ -12,9 +12,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0]
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13]
     env:
-      NSHARDS: 1
+      NSHARDS: 14
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,7 +25,7 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/ACE-Step/ACE-Step-1.5.git ace15
           pip install -q torch==2.10.0 torchaudio==2.10.0 torchvision==0.25.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "transformers>=4.51.0,<4.58.0" "diffusers>=0.37.0" matplotlib scipy soundfile loguru einops accelerate diskcache numba "vector-quantize-pytorch>=1.27.15" "torchao>=0.16.0,<0.17.0" toml peft modelscope typer-slim pytorch-wavelets pywavelets "setuptools<72" huggingface_hub fastapi uvicorn python-multipart
+          pip install -q "transformers>=4.51.0,<4.58.0" "diffusers>=0.37.0" matplotlib scipy soundfile loguru einops accelerate diskcache numba "vector-quantize-pytorch>=1.27.15" "torchao>=0.16.0,<0.17.0" toml peft modelscope typer-slim pytorch-wavelets pywavelets "setuptools<72" huggingface_hub fastapi uvicorn python-multipart demucs librosa
           python -c "from huggingface_hub import snapshot_download; snapshot_download('ACE-Step/Ace-Step1.5',local_dir='ace15/checkpoints',allow_patterns=['acestep-v15-turbo/*','Qwen3-Embedding-0.6B/*','vae/*','config.json'])"
           sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: generate
