@@ -1,0 +1,15 @@
+my jobs [(11, 'Vocal'), (25, 'Vocal'), (39, 'Instrumental')]
+
+============================================================
+Main model not found. Starting automatic download...
+============================================================
+
+Downloading main model from ACE-Step/Ace-Step1.5...
+Destination: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints
+This may take a while depending on your internet connection...
+('[OK] Model initialized successfully on cpu\nMain model: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/acestep-v15-turbo\nVAE: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/vae\nText encoder: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float32\nAttention: sdpa\nCompiled: False\nQuantization: Disabled\nOffload to CPU: False\nOffload DiT to CPU: False\nMLX DiT: Unavailable (PyTorch fallback)\nMLX VAE: Unavailable (PyTorch fallback)', True)
+DONE 11 Mes Histoires (Copines vibe) - Vocal 449 s
+DONE instrumental 11 Mes Histoires (Copines vibe) - Vocal 523 s
+DONE 25 Lettre au vent (Indila Love Story vibe) - Vocal 403 s
+DONE instrumental 25 Lettre au vent (Indila Love Story vibe) - Vocal 474 s
+DONE 39 Fretstorm (Art of Guitar vibe) - Instrumental 395 s
