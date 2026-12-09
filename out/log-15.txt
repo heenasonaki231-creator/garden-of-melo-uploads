@@ -1,0 +1,12 @@
+my jobs [(29, 'Vocal')]
+
+============================================================
+Main model not found. Starting automatic download...
+============================================================
+
+Downloading main model from ACE-Step/Ace-Step1.5...
+Destination: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints
+This may take a while depending on your internet connection...
+('[OK] Model initialized successfully on cpu\nMain model: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/acestep-v15-turbo\nVAE: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/vae\nText encoder: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float32\nAttention: sdpa\nCompiled: False\nQuantization: Disabled\nOffload to CPU: False\nOffload DiT to CPU: False\nMLX DiT: Unavailable (PyTorch fallback)\nMLX VAE: Unavailable (PyTorch fallback)', True)
+DONE 29 Moonlit Spell (Middle of the Night vibe) - Vocal T3 526 s
+DONE instrumental 29 Moonlit Spell (Middle of the Night vibe) - Vocal T3 612 s
