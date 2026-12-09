@@ -1,0 +1,16 @@
+my jobs [(8, 'Vocal'), (22, 'Vocal'), (36, 'Vocal')]
+
+============================================================
+Main model not found. Starting automatic download...
+============================================================
+
+Downloading main model from ACE-Step/Ace-Step1.5...
+Destination: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints
+This may take a while depending on your internet connection...
+('[OK] Model initialized successfully on cpu\nMain model: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/acestep-v15-turbo\nVAE: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/vae\nText encoder: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float32\nAttention: sdpa\nCompiled: False\nQuantization: Disabled\nOffload to CPU: False\nOffload DiT to CPU: False\nMLX DiT: Unavailable (PyTorch fallback)\nMLX VAE: Unavailable (PyTorch fallback)', True)
+DONE 08 Sound Clash Fire (Dubplate vibe) - Vocal 255 s
+DONE instrumental 08 Sound Clash Fire (Dubplate vibe) - Vocal 303 s
+DONE 22 The Old Oak Tree (Somewhere Only We Know vibe) - Vocal 242 s
+DONE instrumental 22 The Old Oak Tree (Somewhere Only We Know vibe) - Vocal 289 s
+DONE 36 Goyang Bersamaku (Anna Patia vibe) - Vocal 249 s
+DONE instrumental 36 Goyang Bersamaku (Anna Patia vibe) - Vocal 297 s
