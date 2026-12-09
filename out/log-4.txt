@@ -1,0 +1,16 @@
+my jobs [(5, 'Vocal'), (19, 'Vocal'), (33, 'Vocal')]
+
+============================================================
+Main model not found. Starting automatic download...
+============================================================
+
+Downloading main model from ACE-Step/Ace-Step1.5...
+Destination: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints
+This may take a while depending on your internet connection...
+('[OK] Model initialized successfully on cpu\nMain model: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/acestep-v15-turbo\nVAE: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/vae\nText encoder: /home/runner/work/garden-of-melo-uploads/garden-of-melo-uploads/ace15/checkpoints/Qwen3-Embedding-0.6B\nDtype: torch.float32\nAttention: sdpa\nCompiled: False\nQuantization: Disabled\nOffload to CPU: False\nOffload DiT to CPU: False\nMLX DiT: Unavailable (PyTorch fallback)\nMLX VAE: Unavailable (PyTorch fallback)', True)
+DONE 05 Through the Static (Faded vibe) - Vocal 362 s
+DONE instrumental 05 Through the Static (Faded vibe) - Vocal 422 s
+DONE 19 Iron Will (Believer vibe) - Vocal 302 s
+DONE instrumental 19 Iron Will (Believer vibe) - Vocal 361 s
+DONE 33 Coins in the Fountain (Arcade vibe) - Vocal 304 s
+DONE instrumental 33 Coins in the Fountain (Arcade vibe) - Vocal 364 s
